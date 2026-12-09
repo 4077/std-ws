@@ -15,7 +15,8 @@ class Main extends \Controller
 {
     public function worker()
     {
-        $port = (int)(ap($this->app->getConfig('ws'), 'port') ?: 8000);
+        $wsConfig = $this->app->getConfig('ws');
+        $port = (int)(ap($wsConfig, 'port') ?: 8000);
 
         $pidDir = abs_path('tmp/std-ws');
         mdir($pidDir);
