@@ -12,10 +12,10 @@
     "minimum-stability": "stable",
     "require": {
         "php": ">=8.5",
-        "fed/ewma-module-installer-plugin": "~0.0.1",
         "fed/ewma": "*",
-        "fed/std": "*",
         "fed/ewma-data-sets": "*",
+        "fed/ewma-module-installer-plugin": "~0.0.1",
+        "fed/std": "*",
         "fed/std-logs": "*",
         "workerman/workerman": "^5.1"
     }
