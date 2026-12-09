@@ -2,6 +2,7 @@
     "name": "fed/std-ws",
     "type": "ewma-module",
     "description": "ewma websocket gateway (Workerman + redis)",
+    "version": "0.1.0",
     "authors": [
         {
             "name": "fed",
