@@ -1,0 +1,20 @@
+{
+    "name": "fed/std-ws",
+    "type": "ewma-module",
+    "description": "ewma websocket gateway (Workerman + redis)",
+    "authors": [
+        {
+            "name": "fed",
+            "email": "ewmafw@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "fed/ewma-module-installer-plugin": "~0.0.1",
+        "fed/ewma": "*",
+        "fed/std": "*",
+        "fed/ewma-data-sets": "*",
+        "fed/std-logs": "*",
+        "workerman/workerman": "^5.1"
+    }
+}
